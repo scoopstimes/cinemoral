@@ -4,7 +4,7 @@
 
 ### Platform Streaming Sinematik Modern & Perpustakaan Media
 
-**Proyek Komunitas oleh JANUAR ADHI N**
+**Project oleh JANUAR ADHI N**
 
 * Aplikasi streaming media super cepat, serverless, dan tanpa database yang dibangun menggunakan Next.js 15 App Router, React 19, TypeScript, dan Tailwind CSS v4.*
 
