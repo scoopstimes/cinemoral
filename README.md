@@ -20,7 +20,7 @@
 
 <br/>
 
-[**Laporkan Bug**](https://github.com/your-username/cinemoral/issues) • [**Ajukan Fitur**](https://github.com/your-username/cinemoral/issues)
+[**Web Live Demo*](https://cinemoral-web-demo.vercel.app)
 
 </div>
 
